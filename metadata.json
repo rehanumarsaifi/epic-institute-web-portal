@@ -1,0 +1,6 @@
+{
+  "name": "Epic Computer Institute",
+  "description": "A modern, premium, fully responsive website and admin management system for EPIC Computer Institute, featuring dynamic course lists, admission enquiries, testimonials, and full-featured admin content management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
